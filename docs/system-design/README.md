@@ -4,7 +4,7 @@ A practical guide to defining requirements, designing a system, evaluating trade
 
 ## How the guides fit together
 
-The [frameworks index](framework/README.md) groups two complementary design guides. The Delivery Framework is the technical sequence for shaping a solution: requirements, core entities, APIs and protocols, data flow, high-level design, and deep dives.
+The [frameworks index](framework/README.md) groups guides for system design, customer-facing delivery, and reliability assessment. The Delivery Framework is the technical sequence for shaping a solution: requirements, core entities, APIs and protocols, data flow, high-level design, and deep dives.
 
 The System Design Process guides the broader design activity: framing the problem, understanding workload and quality goals, comparing options, validating risks, and presenting the proposal to stakeholders. It complements the Delivery Framework and links to supporting methods and artifacts at the relevant stages.
 
@@ -19,6 +19,8 @@ For a worked project journey from specification through implementation and an il
 ## Frameworks
 
 - [Frameworks overview](framework/README.md)
+- [Forward Deployment Engineering Framework](framework/forward-deployment-engineering/README.md)
+- [SRE System Assessment Framework](framework/sre/README.md)
 
 ### Delivery Framework
 

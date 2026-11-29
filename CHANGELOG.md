@@ -10,6 +10,7 @@ Notable project changes are recorded here in reverse chronological order. Entrie
 
 ### Added
 
+- Working drafts for Forward Deployment Engineering and SRE system assessment, linked from the system design guide.
 - Circuit Breaker guidance for dependency protection in the event-driven data platform, including failure handling and proposed validation scenarios.
 - Guidance on Registry, fire-and-forget delivery trade-offs, and optimistic concurrency with version checks and compare-and-swap.
 - Guide to evolutionary architecture, engineering practices, and architectural fitness functions, with examples relevant to the lab.

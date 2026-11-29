@@ -1,10 +1,12 @@
 # System Design Frameworks
 
-This directory groups two complementary approaches for designing systems:
+This directory groups complementary guides for designing, delivering, and assessing systems:
 
 - [Delivery Framework](delivery-framework/README.md) organizes the technical design from requirements through deep dives.
 - [System Design Process](system-design-process/README.md) frames the stakeholder problem, explores options, validates risks, and communicates the proposal.
+- [Forward Deployment Engineering Framework](forward-deployment-engineering/README.md) connects customer discovery and design to implementation, integration, deployment, observation, and iteration.
+- [SRE System Assessment Framework](sre/README.md) provides a working outline for assessing an operating system and prioritizing reliability improvements.
 
-Use them together when shaping a system. They guide design and proposal work; they do not prescribe a specific technology stack or replace operational practices.
+Use these guides where relevant; they complement one another and do not prescribe a specific technology stack.
 
-An SRE framework may be added separately to describe how to assess and operate a system through reliability goals, observability, incident response, and learning from operations. Its scope and stages will be defined from the source guide provided for this project.
+The Forward Deployment Engineering and SRE frameworks are working drafts. Refine them with source material and examples before treating their stages as settled guidance.
