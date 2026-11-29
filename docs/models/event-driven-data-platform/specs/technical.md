@@ -80,13 +80,13 @@ Before changing technologies, compare runtime and build workflow, ecosystem, tea
 
 ## Failure handling and recovery
 
-Define bounded retry policy, duplicate behavior, poison-message handling, DLQ visibility, operator reprocessing, and analytical reconciliation. A production design must add explicit retention, backup, restore, RPO/RTO, and replay policy.
+Define bounded retry policy, duplicate behavior, poison-message handling, DLQ visibility, operator reprocessing, and analytical reconciliation. As a proposed resilience extension, place a Circuit Breaker around analytical-store calls in the processing adapter to fail fast during sustained dependency failure and limit worker exhaustion. Specify its failure classification, window/threshold, cooldown, half-open probe limit, timeout, and handling of rejected work from measured behavior; these values are unresolved. Coordinate it with bounded retries and preserve accepted batches for retry or dead-letter/reprocessing. Do not report projection success while the circuit is open. This is design guidance, not implemented behavior in the current repository. A production design must add explicit retention, backup, restore, RPO/RTO, and replay policy.
 
 ## Validation plan
 
 - Domain tests for batch validation, state transitions, and invariants.
 - Use-case tests for idempotent acceptance, retries, and duplicate processing.
-- Adapter/integration tests for HTTP, queue, and SQL projection behavior.
+- Adapter/integration tests for HTTP, queue, and SQL projection behavior; if the proposed breaker is implemented, cover open/half-open/closed transitions and recoverable handling of rejected calls.
 - Contract tests for event compatibility.
 - End-to-end test from batch submission to final projection, including a failure/DLQ path.
 - Representative load and recovery experiments before making capacity or production SLO claims.

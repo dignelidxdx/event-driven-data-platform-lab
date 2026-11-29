@@ -87,3 +87,7 @@ Before considering a feature complete:
 - **Always:** validate inputs, preserve invariants, document trade-offs, and run focused checks.
 - **Ask first:** database changes, new dependencies, CI/CD changes, remote publication, deployments, or permission changes.
 - **Never:** commit secrets, copy personal configuration, implement custom cryptography, or add distributed complexity only for demonstration.
+
+## Project skills
+
+- `.agents/skills/mvp-web-studio/SKILL.md` — use when shaping or implementing a frontend-only MVP from a business idea; it guides discovery, platform/stack recommendations, visual inputs, and the Delivery Framework workflow.
