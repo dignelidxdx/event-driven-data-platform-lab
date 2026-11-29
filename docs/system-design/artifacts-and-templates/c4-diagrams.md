@@ -23,4 +23,4 @@ Give each diagram a title and scope. Explain shapes, colors, and line styles in 
 
 Begin with context and container views for the modular monolith and its external actors. Add component-level detail only when it helps explain module boundaries, adapters, event flow, or a proposed change. A deployment diagram can show runtime placement when deployment decisions are in scope; a provider-specific cloud diagram is a separate view, not a C4 level by itself.
 
-Link diagrams from the [High-Level Design stage](../delivery-framework/05-high-level-design.md). Preserve editable source alongside rendered output when practical, and avoid keeping stale exports as a second source of truth.
+Link diagrams from the [High-Level Design stage](../framework/delivery-framework/05-high-level-design.md). Preserve editable source alongside rendered output when practical, and avoid keeping stale exports as a second source of truth.

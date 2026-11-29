@@ -1,6 +1,6 @@
 # Artifacts and Templates
 
-Use these artifacts to make design reasoning reviewable and useful to its audience. Select only what helps answer the questions and risks in the [Delivery Framework](../delivery-framework/README.md) and [System Design Process](../system-design-process/README.md).
+Use these artifacts to make design reasoning reviewable and useful to its audience. Select only what helps answer the questions and risks in the [Delivery Framework](../framework/delivery-framework/README.md) and [System Design Process](../framework/system-design-process/README.md).
 
 - [Requirements brief](requirements-brief.md)
 - [System Design Document](system-design-document.md)

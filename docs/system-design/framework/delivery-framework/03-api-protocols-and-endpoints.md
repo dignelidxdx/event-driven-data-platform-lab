@@ -4,7 +4,7 @@ Define how actors and components interact across boundaries. Specify operations,
 
 Choose a communication style based on interaction needs: synchronous request/response, asynchronous messaging, or a combination. Name protocols and endpoint shapes only after clarifying consumers, latency expectations, delivery semantics, and operational constraints. Do not assume that every internal boundary needs a network API.
 
-For a conceptual comparison of REST, gRPC, GraphQL, WebSockets, Server-Sent Events, webhooks, and WebRTC—including when to consider each and their trade-offs—see [Communication Protocols and API Styles](../concepts/communication-protocols.md). This stage applies those options to the system's specific consumers, contracts, and requirements.
+For a conceptual comparison of REST, gRPC, GraphQL, WebSockets, Server-Sent Events, webhooks, and WebRTC—including when to consider each and their trade-offs—see [Communication Protocols and API Styles](../../concepts/communication-protocols.md). This stage applies those options to the system's specific consumers, contracts, and requirements.
 
 ## Common interaction styles
 
@@ -27,8 +27,8 @@ For REST, define resource-oriented paths and HTTP methods, status codes, request
 
 Use **OpenAPI** as a machine-readable description of HTTP paths, methods, parameters, schemas, constraints, responses, and security schemes. Swagger commonly refers to tooling that edits, renders, or serves OpenAPI descriptions; the specification and the tooling are distinct. For GraphQL, publish the schema and examples; for gRPC, define Protocol Buffers and compatibility rules; for async events, define message schemas and delivery semantics. Consider AsyncAPI for documenting event-driven APIs.
 
-Use contract-first design when teams need parallel implementation or stable integration agreements: review the contract, generate or validate clients where useful, and add provider/consumer contract tests. Use [RFC](../artifacts-and-templates/request-for-comments.md) for broad review and the [API and event contract template](../artifacts-and-templates/api-and-event-contract.md) to record behavior. Postman reports API documentation/testing practices but survey results should be read in their stated sample context.
+Use contract-first design when teams need parallel implementation or stable integration agreements: review the contract, generate or validate clients where useful, and add provider/consumer contract tests. Use [RFC](../../artifacts-and-templates/request-for-comments.md) for broad review and the [API and event contract template](../../artifacts-and-templates/api-and-event-contract.md) to record behavior. Postman reports API documentation/testing practices but survey results should be read in their stated sample context.
 
-Document HTTP endpoints, event contracts, and schemas in the [API and event contract](../artifacts-and-templates/api-and-event-contract.md). Include examples, validation rules, error behavior, idempotency where needed, and versioning or compatibility expectations. Use an RFC when a proposed interface needs broad discussion before agreement.
+Document HTTP endpoints, event contracts, and schemas in the [API and event contract](../../artifacts-and-templates/api-and-event-contract.md). Include examples, validation rules, error behavior, idempotency where needed, and versioning or compatibility expectations. Use an RFC when a proposed interface needs broad discussion before agreement.
 
 Validate contracts with representative producer and consumer scenarios. Link each contract to the relevant requirements and data-flow steps.

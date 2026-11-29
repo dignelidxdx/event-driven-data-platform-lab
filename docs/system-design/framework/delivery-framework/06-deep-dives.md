@@ -22,7 +22,7 @@ Draw sequence/state diagrams for timeout, retry, duplicate, out-of-order, and pa
 
 ### Security and operability
 
-Use a [threat model](../artifacts-and-templates/threat-model.md), dependency and configuration review, authorization tests, secret-handling checks, and data-flow review. Validate observability through traces, metrics, logs, alerts, dashboards, and runbooks. Exercise restore, rollback, and incident procedures against agreed RPO/RTO where appropriate.
+Use a [threat model](../../artifacts-and-templates/threat-model.md), dependency and configuration review, authorization tests, secret-handling checks, and data-flow review. Validate observability through traces, metrics, logs, alerts, dashboards, and runbooks. Exercise restore, rollback, and incident procedures against agreed RPO/RTO where appropriate.
 
 ## Example: growing feed traffic
 
@@ -32,6 +32,6 @@ Suppose feed requests increase while publish volume stays similar. Compare p95/p
 
 Trace order creation, payment authorization, timeout, retry, duplicate request, provider callback, and reconciliation. Test idempotency keys and state transitions, define retry limits and terminal/manual-review states, and measure authorization success, duplicate-charge incidents, provider latency, and time spent in pending state. Consider a saga only if the workflow spans independently committed steps and compensation is meaningful.
 
-Useful supporting work may include a [capacity estimate](../artifacts-and-templates/capacity-estimate.md), [threat model](../artifacts-and-templates/threat-model.md), [reliability review](../artifacts-and-templates/reliability-review.md), [database query plan review](../artifacts-and-templates/database-query-plan-review.md), test report, and design review.
+Useful supporting work may include a [capacity estimate](../../artifacts-and-templates/capacity-estimate.md), [threat model](../../artifacts-and-templates/threat-model.md), [reliability review](../../artifacts-and-templates/reliability-review.md), [database query plan review](../../artifacts-and-templates/database-query-plan-review.md), test report, and design review.
 
 Validate critical assumptions with focused prototypes, experiments, or load tests. Summarize unresolved risks and connect outcomes to the [System Design Process validation stage](../system-design-process/08-validation-and-risk-review.md). Update relevant diagrams, contracts, and ADRs when findings change the design.

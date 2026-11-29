@@ -12,7 +12,7 @@ Use this sequence for a new or materially changed model:
 4. Derive the domain model, interfaces, data flow, architecture, technology choices, risks, and validation plan in `specs/technical.md`.
 5. Review the documents with stakeholders, resolve open questions, and keep later plans, tasks, tests, and implementation traceable to the approved specification.
 
-The separation follows the Spec-Driven Development idea of defining what and why before planning how. It does not require a particular tool or impose one universal template. See the [System Design Process](../system-design/system-design-process/README.md) and [Delivery Framework](../system-design/delivery-framework/README.md) for the project's design workflow.
+The separation follows the Spec-Driven Development idea of defining what and why before planning how. It does not require a particular tool or impose one universal template. See the [System Design Process](../system-design/framework/system-design-process/README.md) and [Delivery Framework](../system-design/framework/delivery-framework/README.md) for the project's design workflow.
 
 ## Models
 

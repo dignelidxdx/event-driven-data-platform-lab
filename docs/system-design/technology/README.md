@@ -12,4 +12,4 @@ Technology choices should follow from requirements, workload, team context, deli
 
 - [Onboarding guides](onboarding/README.md) — practical learning paths after a language has been selected.
 
-Use these references in the [System Design Process options and trade-offs stage](../system-design-process/05-options-and-trade-offs.md). Revisit choices when requirements or evidence change.
+Use these references in the [System Design Process options and trade-offs stage](../framework/system-design-process/05-options-and-trade-offs.md). Revisit choices when requirements or evidence change.

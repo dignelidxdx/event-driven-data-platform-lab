@@ -54,4 +54,4 @@ Then validate client support, authentication, payload shape and size, latency an
 - [WebRTC 1.0 W3C Recommendation](https://www.w3.org/TR/webrtc/)
 - [HTTP Semantics (RFC 9110)](https://datatracker.ietf.org/doc/html/rfc9110)
 
-See the [Delivery Framework API, Protocols, and Endpoints stage](../delivery-framework/03-api-protocols-and-endpoints.md) for applying these choices to requirements, endpoint design, contracts, and review artifacts.
+See the [Delivery Framework API, Protocols, and Endpoints stage](../framework/delivery-framework/03-api-protocols-and-endpoints.md) for applying these choices to requirements, endpoint design, contracts, and review artifacts.

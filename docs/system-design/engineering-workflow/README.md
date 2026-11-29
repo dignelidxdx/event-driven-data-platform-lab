@@ -1,6 +1,6 @@
 # Engineering Workflow
 
-This section describes how teams organize repositories, collaborate on changes, and review code. It complements the [Delivery Framework](../delivery-framework/README.md): the framework shapes the solution, while these practices help a team build and review it safely.
+This section describes how teams organize repositories, collaborate on changes, and review code. It complements the [Delivery Framework](../framework/delivery-framework/README.md): the framework shapes the solution, while these practices help a team build and review it safely.
 
 Team workflow and engineering practices are related but distinct. Practices such as automated tests and continuous integration can support an architecture across different team processes. See [evolutionary architecture and engineering practices](../concepts/evolutionary-architecture.md) for guidance on checking important architectural qualities and boundaries as the system changes.
 
@@ -21,7 +21,7 @@ Follow the repository's configured platform and policies; these guides explain c
 
 ## Starting and tracking work
 
-For a change, start with a concise **what, why, and how**: what outcome and scope are intended, why the problem matters, and how the proposed approach could address it. A useful reasoning path is **context → problem → options → recommendation**. It is a thinking aid, not another required artifact; reuse the relevant [System Design Process](../system-design-process/README.md) stages and expand the detail to fit the risk and audience.
+For a change, start with a concise **what, why, and how**: what outcome and scope are intended, why the problem matters, and how the proposed approach could address it. A useful reasoning path is **context → problem → options → recommendation**. It is a thinking aid, not another required artifact; reuse the relevant [System Design Process](../framework/system-design-process/README.md) stages and expand the detail to fit the risk and audience.
 
 At the beginning, identify dependencies, risks, required permissions or access, and external services or teams. Verify access and availability before implementation relies on them, so a missing prerequisite is visible early. Track the work's owner, status, blockers, and next step in the project's existing issue or task tracker. Keep that status current when the scope, dependencies, or decision changes; do not maintain a parallel task list in the RFC.
 

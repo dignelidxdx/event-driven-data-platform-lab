@@ -6,7 +6,7 @@ Architecture patterns describe recurring ways to divide responsibilities and dep
 
 DDD is an approach to modeling software around the business domain, especially when its rules and language are complex. It uses a shared domain vocabulary, bounded contexts, and tactical patterns such as entities, value objects, and aggregates to make rules explicit. For example, an e-commerce system may distinguish the Catalog's `Product` from the Order context's `OrderLine`, even when both refer to the same item.
 
-**Consider DDD when** business rules are complex, the same terms mean different things across teams, or changes repeatedly expose unclear ownership and boundaries. Validate the model with domain experts. DDD can be used inside a modular monolith; it does not require microservices. Its modeling terms and ceremonies add little value when the domain is simple or the team cannot validate the model with business stakeholders. See [Core Entities](../delivery-framework/02-core-entities.md) for where domain discovery fits in the delivery flow.
+**Consider DDD when** business rules are complex, the same terms mean different things across teams, or changes repeatedly expose unclear ownership and boundaries. Validate the model with domain experts. DDD can be used inside a modular monolith; it does not require microservices. Its modeling terms and ceremonies add little value when the domain is simple or the team cannot validate the model with business stakeholders. See [Core Entities](../framework/delivery-framework/02-core-entities.md) for where domain discovery fits in the delivery flow.
 
 ## Layered architecture
 
@@ -58,4 +58,4 @@ Keeps a small core and extends it through plugins or replaceable modules. It sui
 
 **Consider a microkernel when** customers, tenants, or internal teams need to add optional capabilities through a stable extension point (for example, payment or reporting plugins). Specify plugin APIs, version compatibility, permissions, isolation, and failure handling. If extensions are few and controlled by one team, ordinary modules or Strategy may be simpler.
 
-Compare patterns in the [System Design Process options stage](../system-design-process/05-options-and-trade-offs.md) and express the chosen structure in [high-level design](../delivery-framework/05-high-level-design.md).
+Compare patterns in the [System Design Process options stage](../framework/system-design-process/05-options-and-trade-offs.md) and express the chosen structure in [high-level design](../framework/delivery-framework/05-high-level-design.md).

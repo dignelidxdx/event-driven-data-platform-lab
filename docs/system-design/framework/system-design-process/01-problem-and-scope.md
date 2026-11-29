@@ -4,4 +4,4 @@ Agree on the problem before choosing a solution. Identify the stakeholders, user
 
 Capture the current situation and why it needs to change. Separate known facts from assumptions and questions. Define how stakeholders will recognize a useful outcome.
 
-Create a concise [requirements brief](../artifacts-and-templates/requirements-brief.md). Use the Delivery Framework's [Requirements](../delivery-framework/01-requirements.md) stage to develop functional and non-functional requirements.
+Create a concise [requirements brief](../../artifacts-and-templates/requirements-brief.md). Use the Delivery Framework's [Requirements](../delivery-framework/01-requirements.md) stage to develop functional and non-functional requirements.

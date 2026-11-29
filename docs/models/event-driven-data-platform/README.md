@@ -11,7 +11,7 @@ This is a separate learning model in the repository. It is not an ingestion back
 
 ## Worked example
 
-- [End-to-end walkthrough](../../examples/end-to-end/README.md) applies the [Delivery Framework](../../system-design/delivery-framework/README.md) through implementation/testing and a clearly labeled AWS deployment design.
+- [End-to-end walkthrough](../../examples/end-to-end/README.md) applies the [Delivery Framework](../../system-design/framework/delivery-framework/README.md) through implementation/testing and a clearly labeled AWS deployment design.
 
 ## Status
 

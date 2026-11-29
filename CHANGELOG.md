@@ -4,6 +4,10 @@ Notable project changes are recorded here in reverse chronological order. Entrie
 
 ## Unreleased
 
+### Changed
+
+- Grouped the Delivery Framework and System Design Process under `docs/system-design/framework/` and clarified their complementary purposes.
+
 ### Added
 
 - Circuit Breaker guidance for dependency protection in the event-driven data platform, including failure handling and proposed validation scenarios.

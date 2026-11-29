@@ -4,7 +4,7 @@ Describe the major components, their responsibilities, boundaries, dependencies,
 
 Start with the simplest architecture that satisfies the requirements. In this lab, the current design direction is an evolving modular monolith with explicit domain modules and ports at infrastructure boundaries. Consider service extraction only when requirements, ownership, or measured constraints justify its additional operational and consistency costs.
 
-Use C4 context and container diagrams to communicate system boundaries and deployable units. Add component-level detail only where it answers a concrete question. Record significant choices and rejected alternatives in an [Architecture Decision Record](../artifacts-and-templates/architecture-decision-record.md); use an [RFC](../artifacts-and-templates/request-for-comments.md) to solicit feedback before a decision when appropriate.
+Use C4 context and container diagrams to communicate system boundaries and deployable units. Add component-level detail only where it answers a concrete question. Record significant choices and rejected alternatives in an [Architecture Decision Record](../../artifacts-and-templates/architecture-decision-record.md); use an [RFC](../../artifacts-and-templates/request-for-comments.md) to solicit feedback before a decision when appropriate.
 
 ## Choose a diagram for the question
 
@@ -28,6 +28,6 @@ Start with forecast workload and identify the bottleneck before adding infrastru
 
 Example progression for a read-heavy public feed: first measure request rate, p95/p99 latency, errors, cacheability, and database saturation; then consider a CDN for cacheable static/media or public responses, application caching for suitable reads, and a load balancer across stateless app instances. If database capacity remains limiting, investigate read replicas, partitioning, query redesign, or a projection/read model, each with consistency and operational trade-offs. A load balancer distributes traffic; it does not fix a saturated database or slow dependency.
 
-For a small lab, these are design considerations, not a requirement to deploy a CDN, load balancer, broker, or microservices. Record the trigger for scaling and validate changes with representative load tests. See [capacity estimate](../artifacts-and-templates/capacity-estimate.md), [reliability review](../artifacts-and-templates/reliability-review.md), and [distributed systems](../concepts/distributed-systems.md).
+For a small lab, these are design considerations, not a requirement to deploy a CDN, load balancer, broker, or microservices. Record the trigger for scaling and validate changes with representative load tests. See [capacity estimate](../../artifacts-and-templates/capacity-estimate.md), [reliability review](../../artifacts-and-templates/reliability-review.md), and [distributed systems](../../concepts/distributed-systems.md).
 
 Check that every component has a clear responsibility, dependencies point in intended directions, and the design can be traced back to requirements, entities, contracts, and data flows.

@@ -18,4 +18,4 @@ Use backward-compatible changes when producers and consumers deploy at different
 
 `EXPLAIN` or a database equivalent shows how a query may be executed; an analyze mode may execute it and report observed behavior. Use representative query parameters and data distributions, and understand the database-specific implications before running execution modes on production workloads.
 
-See [database query plan review](../artifacts-and-templates/database-query-plan-review.md) and the Delivery Framework [deep dives](../delivery-framework/06-deep-dives.md).
+See [database query plan review](../artifacts-and-templates/database-query-plan-review.md) and the Delivery Framework [deep dives](../framework/delivery-framework/06-deep-dives.md).

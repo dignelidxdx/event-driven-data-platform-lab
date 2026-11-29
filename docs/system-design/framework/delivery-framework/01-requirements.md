@@ -32,10 +32,10 @@ Instead of “the feed must be fast,” state the operation, expected load, perc
 
 ### Supporting methods and documents
 
-Start with a [requirements brief](../artifacts-and-templates/requirements-brief.md). Use a [System Design Document](../artifacts-and-templates/system-design-document.md) as the proposal that connects requirements, workload, architecture, and validation. A short RFC is useful when several stakeholders need to compare approaches. A quality-attribute workshop or scenario review can make latency, availability, consistency, recoverability, security, and cost trade-offs explicit.
+Start with a [requirements brief](../../artifacts-and-templates/requirements-brief.md). Use a [System Design Document](../../artifacts-and-templates/system-design-document.md) as the proposal that connects requirements, workload, architecture, and validation. A short RFC is useful when several stakeholders need to compare approaches. A quality-attribute workshop or scenario review can make latency, availability, consistency, recoverability, security, and cost trade-offs explicit.
 
 ## Capture and validation
 
-Record scope, users, workflows, exclusions, dependencies, constraints, assumptions, and success measures in a [requirements brief](../artifacts-and-templates/requirements-brief.md). For broad design work, maintain a [System Design Document](../artifacts-and-templates/system-design-document.md) as the evolving proposal. The [System Design Process](../system-design-process/02-requirements-and-workload.md) adds workload estimation and quality-attribute scenarios.
+Record scope, users, workflows, exclusions, dependencies, constraints, assumptions, and success measures in a [requirements brief](../../artifacts-and-templates/requirements-brief.md). For broad design work, maintain a [System Design Document](../../artifacts-and-templates/system-design-document.md) as the evolving proposal. The [System Design Process](../system-design-process/02-requirements-and-workload.md) adds workload estimation and quality-attribute scenarios.
 
 Check that requirements are unambiguous, testable, prioritized, and consistent. Review them with stakeholders before using them to justify architecture or technology decisions.

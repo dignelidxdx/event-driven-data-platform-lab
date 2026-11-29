@@ -17,9 +17,9 @@ It is complemented by the [System Design Process](../system-design-process/READM
 
 | Stage | Useful methods or artifacts |
 |---|---|
-| Requirements | [Requirements brief](../artifacts-and-templates/requirements-brief.md), workload assumptions, quality goals |
+| Requirements | [Requirements brief](../../artifacts-and-templates/requirements-brief.md), workload assumptions, quality goals |
 | Core entities | Domain model, glossary, and DDD techniques where useful |
-| API, protocols, and endpoints | [API and event contract](../artifacts-and-templates/api-and-event-contract.md), sequence diagrams, RFC for broad review |
+| API, protocols, and endpoints | [API and event contract](../../artifacts-and-templates/api-and-event-contract.md), sequence diagrams, RFC for broad review |
 | Data flow | Data-flow diagram, event schemas, C4 diagrams where they clarify boundaries |
 | High-level design | C4 context/container diagrams; ADRs for significant decisions |
 | Deep dives | Capacity estimate, threat model, reliability review, query-plan analysis with `EXPLAIN` |

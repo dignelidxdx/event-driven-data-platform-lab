@@ -62,7 +62,7 @@ An operation is idempotent when repeating the same request or message produces t
 
 **Message-consumer example:** a consumer records a message or business-operation identifier in an inbox/deduplication store in the same transaction as its state change. Redelivery then does not apply that change twice. For external side effects, use the external provider's idempotency mechanism or a recoverable workflow; local deduplication cannot make a remote call atomic.
 
-Idempotency is not the same as “the code ran once,” and it does not mean every repeated request must return the same HTTP status or response bytes. Define which business effect must happen at most once for a key and what a duplicate caller should observe. HTTP methods such as PUT are specified as idempotent in their intended effect, but POST operations and message handlers need application-level design when retries must be safe. See [API and protocols](../delivery-framework/03-api-protocols-and-endpoints.md), [data flow](../delivery-framework/04-data-flow.md), and [deep dives](../delivery-framework/06-deep-dives.md) for applying and testing it.
+Idempotency is not the same as “the code ran once,” and it does not mean every repeated request must return the same HTTP status or response bytes. Define which business effect must happen at most once for a key and what a duplicate caller should observe. HTTP methods such as PUT are specified as idempotent in their intended effect, but POST operations and message handlers need application-level design when retries must be safe. See [API and protocols](../framework/delivery-framework/03-api-protocols-and-endpoints.md), [data flow](../framework/delivery-framework/04-data-flow.md), and [deep dives](../framework/delivery-framework/06-deep-dives.md) for applying and testing it.
 
 ## Optimistic concurrency and compare-and-swap
 
@@ -76,4 +76,4 @@ For example, read an order with version 7, compute a change, then update it with
 
 Consistency models describe what reads can observe relative to writes. CAP is a constrained result about behavior during a network partition, not a general rule that systems choose any two properties at all times. State the failure scenario and guarantees before applying it to a design.
 
-See [data and storage](data-and-storage.md) and the Delivery Framework's [data-flow](../delivery-framework/04-data-flow.md) and [deep dives](../delivery-framework/06-deep-dives.md).
+See [data and storage](data-and-storage.md) and the Delivery Framework's [data-flow](../framework/delivery-framework/04-data-flow.md) and [deep dives](../framework/delivery-framework/06-deep-dives.md).

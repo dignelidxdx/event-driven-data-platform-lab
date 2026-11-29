@@ -1,6 +1,6 @@
 # Concepts
 
-Reference notes for ideas used by the [Delivery Framework](../delivery-framework/README.md) and [System Design Process](../system-design-process/README.md). They explain context and trade-offs; consult them when a design question calls for more depth.
+Reference notes for ideas used by the [Delivery Framework](../framework/delivery-framework/README.md) and [System Design Process](../framework/system-design-process/README.md). They explain context and trade-offs; consult them when a design question calls for more depth.
 
 - [Architecture patterns](architecture-patterns.md) — DDD, layered, hexagonal, Clean/Onion, modular monolith, microservices, Strangler Fig, and microkernel.
 - [Application patterns](application-patterns.md) — MVP, Adapter, Repository, Strategy, and Registry patterns used within an application.

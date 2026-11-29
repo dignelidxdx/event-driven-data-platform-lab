@@ -20,6 +20,6 @@ Use a data-flow diagram for trust boundaries and data stores, a sequence diagram
 
 For a CDC-to-warehouse design, show the transaction commit, log capture, connector/stream, transformation, warehouse write, deduplication key, schema evolution, and freshness target. Test backfill and recovery as well as the steady-state path.
 
-Use a data-flow or sequence diagram when prose obscures the path. C4 diagrams can show system context and containers; event schemas and API contracts describe the payload boundaries. Link diagrams to the workflow requirements and [API and event contracts](../artifacts-and-templates/api-and-event-contract.md).
+Use a data-flow or sequence diagram when prose obscures the path. C4 diagrams can show system context and containers; event schemas and API contracts describe the payload boundaries. Link diagrams to the workflow requirements and [API and event contracts](../../artifacts-and-templates/api-and-event-contract.md).
 
 For the lab's order flow, trace catalog and cart interactions through order creation, publication of `OrderPlaced`, projection updates, and the payment port. Keep the diagram aligned with implemented behavior as the lab evolves.

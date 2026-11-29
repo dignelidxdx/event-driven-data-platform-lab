@@ -2,7 +2,7 @@
 
 This process helps a team move from a stakeholder problem to a validated and communicable system proposal. It complements the [Delivery Framework](../delivery-framework/README.md): that framework organizes the technical solution through requirements, core entities, interfaces, data flow, high-level design, and deep dives; this process frames the design work, makes trade-offs explicit, validates risk, and prepares a stakeholder walkthrough.
 
-Use the depth appropriate to the change. A small feature may need a short requirements note and one diagram. A high-scale or high-risk system may need workload estimates, multiple alternatives, detailed failure analysis, and review artifacts. The [System Design Document](../artifacts-and-templates/system-design-document.md) can serve as the evolving proposal.
+Use the depth appropriate to the change. A small feature may need a short requirements note and one diagram. A high-scale or high-risk system may need workload estimates, multiple alternatives, detailed failure analysis, and review artifacts. The [System Design Document](../../artifacts-and-templates/system-design-document.md) can serve as the evolving proposal.
 
 ## Stages
 

@@ -1,6 +1,6 @@
 # Delivery Framework Walkthrough
 
-This walkthrough applies each of the six [Delivery Framework stages](../../system-design/delivery-framework/README.md) to the batch-ingestion example.
+This walkthrough applies each of the six [Delivery Framework stages](../../system-design/framework/delivery-framework/README.md) to the batch-ingestion example.
 
 ## 1. Requirements
 
