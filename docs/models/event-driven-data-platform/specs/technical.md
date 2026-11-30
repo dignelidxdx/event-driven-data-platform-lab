@@ -4,6 +4,8 @@
 
 This document describes the local educational implementation direction. The [functional specification](functional.md) is authoritative for user-visible behavior. AWS, Snowflake, and production operation are possible future evolutions, not current implementation commitments.
 
+The first implementation slice scaffolds a Python package and a framework-independent domain core. HTTP, asynchronous delivery, persistence, and telemetry adapters are follow-up work. The repository-wide TypeScript convention applies to TypeScript modules; this model follows its explicitly selected Python learning stack, as also described in the [worked code path](../../../examples/end-to-end/04-code-and-testing.md).
+
 ## Domain model
 
 - `ScientificBatch`: accepted unit of submitted work with identity and lifecycle.
