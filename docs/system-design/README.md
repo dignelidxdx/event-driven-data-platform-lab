@@ -21,6 +21,8 @@ For a worked project journey from specification through implementation and an il
 - [Frameworks overview](framework/README.md)
 - [Forward Deployment Engineering Framework](framework/forward-deployment-engineering/README.md)
 - [SRE System Assessment Framework](framework/sre/README.md)
+- [SRE assessment steps](framework/sre/README.md#assessment-steps)
+- [SRE assessment worksheet](framework/sre/assessment-worksheet.md)
 
 ### Delivery Framework
 

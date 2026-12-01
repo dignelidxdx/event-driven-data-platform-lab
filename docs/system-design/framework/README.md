@@ -9,4 +9,4 @@ This directory groups complementary guides for designing, delivering, and assess
 
 Use these guides where relevant; they complement one another and do not prescribe a specific technology stack.
 
-The Forward Deployment Engineering and SRE frameworks are working drafts. Refine them with source material and examples before treating their stages as settled guidance.
+The Forward Deployment Engineering and SRE frameworks are working drafts. Refine them with source material and examples before treating their stages as settled guidance. The [SRE assessment worksheet](sre/assessment-worksheet.md) supports the six steps listed in the SRE framework.

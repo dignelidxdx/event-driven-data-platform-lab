@@ -1,65 +1,44 @@
 # SRE System Assessment Framework
 
-> **Working draft:** This outline is a starting point for collaborative development. Refine its stages and terminology using the source excerpts shared for this project. It is not a complete operating standard.
+> **Working draft for review:** This framework is a collaborative starting point for assessing a new or existing system from an SRE perspective. Its stages and prompts require review against the system context; they are not an approved operational standard or a substitute for the judgment of the responsible SRE and stakeholders.
 
 ## Purpose
 
-Provide a practical way to understand and assess a system from a Site Reliability Engineering (SRE) perspective: how users experience it, how it behaves in production, how failures are detected and handled, and how operational evidence guides reliability improvements.
+Help an SRE reason about reliability throughout a system's lifecycle: frame user and business outcomes, assess design and operational risks, and turn evidence into owned improvements. It can be used while designing a new system, before launch, or to assess a running service. For a new system, unknown production evidence becomes a design and validation question rather than an assumed fact.
 
-## Scope and boundaries
+This guide complements the [Delivery Framework](../delivery-framework/README.md), which structures technical design, and the [System Design Process](../system-design-process/README.md), which frames the stakeholder problem and validates design choices. SRE practices should be adapted to the system's risks, scale, team, and constraints; they are not a mandatory maturity ladder.
 
-This framework focuses on reading and improving an operating system. It complements, rather than replaces, the design-oriented guides:
+## How to use the framework
 
-- The [Delivery Framework](../delivery-framework/README.md) guides the technical design from requirements through deep dives.
-- The [System Design Process](../system-design-process/README.md) frames the stakeholder problem, compares design options, validates risks, and communicates a proposal.
-- This SRE framework starts from the system and its operational evidence, then guides assessment and improvement.
+Work through the six steps with the people who understand the users, product goals, architecture, data, and operations. Begin with the initial question for each step, then ask follow-ups based on the answers and evidence. Record sources and scope, distinguish facts from goals, estimates, assumptions, and unknowns, and summarize the findings before moving on. Revisit earlier steps when new evidence changes the picture.
 
-Reuse existing explanations and artifacts instead of repeating them. In particular, refer to [reliability and metrics](../../concepts/reliability-and-metrics.md), the [reliability review](../../artifacts-and-templates/reliability-review.md), and the [runbook template](../../artifacts-and-templates/runbook.md). Add a new artifact only when the SRE workflow reveals a distinct need.
+The evaluator should identify gaps and trade-offs, not silently fill them in. Do not invent SLOs, capacity numbers, recovery objectives, or maturity ratings. A missing answer is an explicit unknown or risk to resolve with its owner. The SRE responsible for the assessment and relevant stakeholders must validate conclusions, objectives, priorities, and acceptance of risk.
 
-## Initial workflow outline
+Use the [SRE assessment worksheet](assessment-worksheet.md) to capture the conversation. Reuse the [reliability and metrics concepts](../../concepts/reliability-and-metrics.md), [reliability review template](../../artifacts-and-templates/reliability-review.md), and [runbook template](../../artifacts-and-templates/runbook.md) when a step needs a more detailed artifact.
 
-These stages are provisional prompts for assessing a system. Their order and contents will evolve as we review source material and apply the framework to examples.
+## Assessment steps
 
-1. **Understand users and critical journeys** — identify who depends on the system, which outcomes matter, and where service boundaries begin and end.
-2. **Map the running system** — trace request and data paths, dependencies, ownership, and operational boundaries using available diagrams and evidence.
-3. **Read service behavior** — identify observable signals and define relevant SLIs from user-visible outcomes. Use actual evidence where available; mark missing data and assumptions.
-4. **Assess reliability objectives** — review existing SLOs, alert thresholds, and error-budget policies if the service uses them. Do not invent targets; surface unclear ownership or definitions.
-5. **Examine detection and response** — assess whether telemetry and alerts support diagnosis and action, and whether runbooks, escalation, and recovery procedures are usable.
-6. **Trace failure and recovery behavior** — follow important dependency and component failures through impact, containment, data safety, restoration, and verification.
-7. **Learn from operations** — use incident records, changes, recurring work, and operational toil to identify risks and improvement opportunities.
-8. **Prioritize reliability work** — connect proposed actions to user impact and evidence, assign ownership, and define how improvement will be verified.
+1. [Understand the system and its context](01-system-context.md)
+2. [Define reliability expectations and acceptable risk](02-reliability-expectations.md)
+3. [Analyze architecture and failure behavior](03-architecture-and-failures.md)
+4. [Assess observability and operational readiness](04-observability-and-operations.md)
+5. [Evaluate change safety and operational learning](05-change-safety-and-learning.md)
+6. [Prioritize and validate improvements](06-improvements-and-validation.md)
 
-The stages are not a mandatory checklist. Select the depth according to system criticality, available evidence, and the question being investigated.
+## Assessment output and review
 
-## Guiding principle: Start small, prove value, scale smart
+The assessment should leave a traceable record of context, evidence, unknowns, risks, trade-offs, decisions, and owned actions. Findings are hypotheses when evidence is incomplete. The evaluator may ask follow-up questions and draft a summary, but the responsible SRE and stakeholders review and confirm the system context, SLI/SLO choices, risk acceptance, priorities, and action ownership before treating them as decisions.
 
-Apply the framework incrementally:
+## Source-informed foundations
 
-- **Start small:** choose one service, critical user journey, or operational risk with a clear boundary. Establish what is known and what remains uncertain before expanding the assessment.
-- **Prove value:** connect the assessment to a user or operational outcome. Use available service indicators, incidents, recovery evidence, or toil observations to show whether an action helps. Treat missing or weak evidence as a finding, not as proof of reliability.
-- **Scale smart:** expand practices that have demonstrated value, adapting them to each service's criticality, architecture, ownership, and evidence. Reuse useful definitions and tools, but avoid imposing identical objectives or processes where the context differs.
-
-This principle guides how to adopt the framework; it does not add mandatory stages or justify numerical targets without evidence and agreement.
-
-## Working principles
-
-- Start from user impact and observed behavior, not infrastructure inventory alone.
-- Separate measured facts, stakeholder objectives, estimates, and unknowns.
-- Treat metrics as evidence only when their definitions, scope, time window, and data source are clear.
-- Connect alerts and runbooks to decisions or actions; dashboards alone do not demonstrate readiness.
-- Prefer specific, testable reliability improvements over unsupported claims or generic best-practice lists.
-- Keep recommendations conditional on the service context, team ownership, and available evidence.
-
-## Open questions for development
-
-- What system boundaries and operating context should the initial assessment establish?
-- Which signals and operational records should be considered when direct production access is unavailable?
-- How should the framework handle services without agreed SLOs or reliable telemetry?
-- Which incident learning and toil concepts from the source guide belong in the core workflow?
-- What worked example should be used to validate the stages without implying a real company's internal design?
+This draft synthesizes the topics reviewed from *Site Reliability Engineering: How Google Runs Production Systems, 2nd Edition*: user-centered reliability objectives and error budgets; observability; on-call and incident management; blameless postmortems and systemic safety analysis; toil and automation; capacity, overload, and failure domains; data integrity and recovery; resilient product and platform design; and applying SRE principles to AI workloads and AI-assisted operations. It uses these as design principles, not as a claim that the book prescribes this exact six-step sequence. Example ROI figures or targets must be treated as illustrative unless supported by project evidence.
 
 ## Related material
 
+- [Delivery Framework](../delivery-framework/README.md)
+- [System Design Process](../system-design-process/README.md)
+- [Assessment steps](#assessment-steps)
 - [Reliability and metrics](../../concepts/reliability-and-metrics.md)
+- [SRE assessment worksheet](assessment-worksheet.md)
 - [Reliability review template](../../artifacts-and-templates/reliability-review.md)
 - [Runbook template](../../artifacts-and-templates/runbook.md)

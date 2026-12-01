@@ -11,6 +11,7 @@ Notable project changes are recorded here in reverse chronological order. Entrie
 ### Added
 
 - Dependency-free Python package scaffold for the event-driven data platform model, with documented layer boundaries and deferred adapter scope.
+- Expanded the SRE system assessment working draft into a six-step, source-informed framework for new and operating systems, with a reusable assessment worksheet and explicit SRE/stakeholder review.
 - Working drafts for Forward Deployment Engineering and SRE system assessment, linked from the system design guide.
 - Circuit Breaker guidance for dependency protection in the event-driven data platform, including failure handling and proposed validation scenarios.
 - Guidance on Registry, fire-and-forget delivery trade-offs, and optimistic concurrency with version checks and compare-and-swap.
