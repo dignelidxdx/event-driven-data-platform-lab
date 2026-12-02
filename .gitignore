@@ -148,8 +148,10 @@ vite.config.ts.timestamp-*
 # Turbo Repo
 .turbo
 
-# Local Codex metadata and workspace state
-.codex/
+# Local Codex metadata and workspace state; retain the portable project role registry
+.codex/*
+!.codex/
+!.codex/config.toml
 
 # Locally generated skill registry
 .atl/

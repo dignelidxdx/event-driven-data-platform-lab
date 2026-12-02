@@ -1,0 +1,35 @@
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 4
+
+[agents.frontend]
+description = "Build or review user-facing web interfaces using the repository's frontend conventions and justified React, JavaScript, TypeScript, CSS, or SCSS choices."
+config_file = "../.agents/agents/frontend.toml"
+
+[agents.backend]
+description = "Design and implement backend services and APIs using the language selected by the relevant model specification."
+config_file = "../.agents/agents/backend.toml"
+
+[agents.backend_expert]
+description = "Review backend code for justified design patterns, duplication, SOLID concerns, and maintainability risks."
+config_file = "../.agents/agents/backend-expert.toml"
+
+[agents.code_quality_reviewer]
+description = "Review executable code for unused code, duplication, complexity, anti-patterns, and justified maintainability improvements."
+config_file = "../.agents/agents/code-quality-reviewer.toml"
+
+[agents.platform_devops]
+description = "Design and implement justified delivery and cloud platform changes across containers, CI/CD, AWS, and selected managed services."
+config_file = "../.agents/agents/platform-devops.toml"
+
+[agents.architecture_sre]
+description = "Assess system design, reliability, operability, and architecture trade-offs using this repository's learning frameworks."
+config_file = "../.agents/agents/architecture-sre.toml"
+
+[agents.security_reviewer]
+description = "Perform read-only security reviews, prioritizing evidence-backed findings and OWASP-aligned risks."
+config_file = "../.agents/agents/security-reviewer.toml"
+
+[agents.event_driven_data]
+description = "Shape event-driven and data-platform designs that fit this educational lab and avoid unjustified distributed infrastructure."
+config_file = "../.agents/agents/event-driven-data.toml"

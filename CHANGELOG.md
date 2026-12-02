@@ -10,6 +10,7 @@ Notable project changes are recorded here in reverse chronological order. Entrie
 
 ### Added
 
+- Read-only code quality reviewer agent for evidence-backed findings on unused code, duplication, complexity, and maintainability.
 - Dependency-free Python package scaffold for the event-driven data platform model, with documented layer boundaries and deferred adapter scope.
 - Expanded the SRE system assessment working draft into a six-step, source-informed framework for new and operating systems, with a reusable assessment worksheet and explicit SRE/stakeholder review.
 - Working drafts for Forward Deployment Engineering and SRE system assessment, linked from the system design guide.
