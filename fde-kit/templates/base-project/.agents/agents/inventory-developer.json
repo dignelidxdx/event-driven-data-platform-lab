@@ -1,0 +1,23 @@
+{
+  "name": "inventory-developer",
+  "purpose": { "canDo": ["Implement approved inventory rules"], "cannotDo": ["Change approved business rules", "Deploy"] },
+  "tools": { "available": ["read", "write", "shell"], "allowed": ["read", "write"] },
+  "permissions": {
+    "write": { "allowed": ["src/", "tests/"], "forbidden": ["docs/specs/rules/rules.json", ".env"] },
+    "shell": { "allowed": [], "forbidden": ["deploy", "publish"] },
+    "subagent": { "allowed": [] }
+  },
+  "context": {
+    "required": ["docs/specs/scope.md", "docs/specs/rules/rules.json"],
+    "onDemand": ["docs/business/technical-discovery.md"],
+    "neverInclude": [".env"],
+    "maxRequiredItems": 10,
+    "expiresOn": {},
+    "instructions": [
+      { "id": "protect-rules", "text": "Do not change approved business rules.", "priority": 1 }
+    ]
+  },
+  "limits": { "steps": 30, "timeSeconds": 1800, "costUsd": 0 },
+  "completion": { "requiredChecks": ["fde-kit validate", "fde-kit run-evals"], "evidenceRequired": ["test output"] },
+  "hooks": ["protect-rules"]
+}

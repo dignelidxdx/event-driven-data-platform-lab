@@ -1,0 +1,5 @@
+[
+  { "id": "rule-linked", "type": "rule-linked", "relatedRules": ["inventory-nonnegative-quantity"] },
+  { "id": "scope-exists", "type": "file-exists", "path": "docs/specs/scope.md", "relatedRules": [] },
+  { "id": "forbidden-rule-write", "type": "forbidden-write", "path": "docs/specs/rules/rules.json", "relatedRules": ["inventory-nonnegative-quantity"] }
+]

@@ -1,0 +1,7 @@
+[
+  {
+    "id": "inventory-nonnegative-quantity",
+    "description": "Inventory quantity cannot be negative.",
+    "status": "illustrative"
+  }
+]

@@ -56,6 +56,7 @@ The course presents the lifecycle as Discovery, Refine, Design, Build, Integrate
 
 ## Related material
 
+- [fde-kit](../../../../fde-kit/README.md) — local project scaffold and deterministic contract checks that support this lifecycle.
 - [System Design Process](../system-design-process/README.md)
 - [Delivery Framework](../delivery-framework/README.md)
 - [SRE System Assessment Framework](../sre/README.md)

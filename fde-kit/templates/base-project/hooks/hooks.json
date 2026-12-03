@@ -1,0 +1,11 @@
+[
+  {
+    "name": "protect-rules",
+    "event": "beforeToolUse",
+    "matcher": { "tool": "write", "paths": ["docs/specs/rules/rules.json"] },
+    "action": "deny",
+    "failureMode": "closed",
+    "description": "Block changes to approved rules at runtime when a hook adapter is installed.",
+    "test": "forbidden-rule-write"
+  }
+]

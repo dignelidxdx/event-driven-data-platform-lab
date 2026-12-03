@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "name": "{{PROJECT_NAME}}",
+  "domains": {
+    "product": "required",
+    "actors": "required",
+    "identity": "recommended",
+    "authorization": "recommended",
+    "core-domain": "required",
+    "data": "required",
+    "workflow": "required",
+    "integrations": "optional",
+    "notifications": "optional",
+    "audit": "recommended",
+    "operations": "required",
+    "security": "required",
+    "billing": "not-applicable",
+    "reporting": "optional",
+    "ai": "not-applicable"
+  },
+  "mcp": { "enabled": false, "manifest": "mcp/servers.json" }
+}
