@@ -26,8 +26,6 @@ server.registerResource('demo-project', 'fde://demo/project', {
   mimeType: 'application/json'
 }, async (uri) => ({ contents: [{ uri: uri.href, mimeType: 'application/json', text: JSON.stringify(demo, null, 2) }] }));
 
-const transport = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined });
-await server.connect(transport);
 const http = createServer((request, response) => {
   if (request.url !== '/mcp') {
     response.writeHead(404).end('Not found');
@@ -37,7 +35,12 @@ const http = createServer((request, response) => {
     response.writeHead(405).end('Method not allowed');
     return;
   }
-  void transport.handleRequest(request as IncomingMessage & { auth?: unknown }, response).catch((error: unknown) => {
+  void (async () => {
+    const transport = new StreamableHTTPServerTransport({ sessionIdGenerator: undefined });
+    await server.connect(transport);
+    await transport.handleRequest(request as IncomingMessage & { auth?: unknown }, response);
+    await transport.close();
+  })().catch((error: unknown) => {
     console.error(error instanceof Error ? error.message : String(error));
     if (!response.headersSent) response.writeHead(500).end('MCP request failed');
   });
@@ -45,6 +48,5 @@ const http = createServer((request, response) => {
 http.listen(port, host, () => console.log(`fde-kit mock MCP listening at http://${host}:${port}/mcp`));
 for (const signal of ['SIGINT', 'SIGTERM'] as const) process.on(signal, () => {
   http.close();
-  void transport.close();
   void server.close();
 });
