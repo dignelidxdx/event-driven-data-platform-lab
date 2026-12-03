@@ -8,6 +8,6 @@ Reference notes for ideas used by the [Delivery Framework](../framework/delivery
 - [Communication protocols and API styles](communication-protocols.md) — REST, gRPC, GraphQL, WebSockets, SSE, webhooks, and WebRTC, with selection criteria and trade-offs.
 - [Distributed systems](distributed-systems.md) — event-driven architecture, fire-and-forget, CQRS, Event Sourcing, Saga, idempotency, optimistic concurrency, and consistency.
 - [Design principles and anti-patterns](design-principles-and-anti-patterns.md)
-- [Data and storage](data-and-storage.md)
+- [Data and storage](data-and-storage.md) — data workloads and trade-offs, transactions, migrations, and query plans.
 - [Reliability and metrics](reliability-and-metrics.md)
 - [Evolutionary architecture and engineering practices](evolutionary-architecture.md) — iterative change, process versus engineering practices, and architectural fitness functions.

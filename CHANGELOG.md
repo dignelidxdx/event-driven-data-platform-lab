@@ -10,6 +10,7 @@ Notable project changes are recorded here in reverse chronological order. Entrie
 
 ### Added
 
+- Expanded the data and storage concept reference with workloads, sources of truth, derived data, and architecture trade-offs.
 - Local `fde-kit` MVP with project scaffolding, declarative agent and hook contracts, deterministic validation and evaluations, and an executable inventory example.
 - Read-only code quality reviewer agent for evidence-backed findings on unused code, duplication, complexity, and maintainability.
 - Dependency-free Python package scaffold for the event-driven data platform model, with documented layer boundaries and deferred adapter scope.

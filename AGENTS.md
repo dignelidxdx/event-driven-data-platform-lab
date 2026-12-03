@@ -72,6 +72,8 @@ Before considering a feature complete:
 ## System design documentation conventions
 
 - Keep documentation in English and use the existing names and structure under `docs/system-design/`.
+- Before adding a system design concept, search the concept catalog and existing pages for the same or a closely related topic. Add or expand the best-fitting existing page and update its index entry instead of creating a near-duplicate page.
+- If a concept appears to need its own new file, explain why it cannot fit clearly in an existing page and ask the user to approve the split before creating that file. Do not create the new concept file until approved.
 - Keep worked walkthroughs under `docs/examples/` and distinguish implemented behavior from proposed extensions or deployment designs.
 - Organize independent business or learning models under `docs/models/<model>/specs/functional.md` and `technical.md`; do not imply that separate models are integrated unless a specification explicitly defines that relationship. Keep functional intent separate from technical choices and link both from the model README.
 - Functional specs state purpose/motivation, stakeholders, goals/non-goals, scope/boundaries, actors, use cases, business rules, acceptance criteria, assumptions, and open questions. Technical specs state domain/core entities, workload and quality attributes, contracts/data flow, architecture alternatives, technology rationale, security, observability, failure/recovery, validation, and unresolved decisions.

@@ -53,7 +53,7 @@ For a worked project journey from specification through implementation and an il
 - [Communication protocols and API styles](concepts/communication-protocols.md)
 - [Distributed systems](concepts/distributed-systems.md)
 - [Design principles and anti-patterns](concepts/design-principles-and-anti-patterns.md)
-- [Data and storage](concepts/data-and-storage.md)
+- [Data and storage](concepts/data-and-storage.md) — data workloads and trade-offs, transactions, migrations, and query plans.
 - [Reliability and metrics](concepts/reliability-and-metrics.md)
 
 ## Technology selection and onboarding
