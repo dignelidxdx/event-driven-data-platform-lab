@@ -7,6 +7,7 @@ Notable project changes are recorded here in reverse chronological order. Entrie
 ### Changed
 
 - Clarified the roles of the AWS architecture guide, services catalog, and `platform_devops` project agent.
+- Added an Impact vs. Effort matrix to the technology decision template for prioritizing architecture options.
 
 ### Changed
 

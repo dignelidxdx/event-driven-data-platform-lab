@@ -22,7 +22,7 @@ It is complemented by the [System Design Process](../system-design-process/READM
 | API, protocols, and endpoints | [API and event contract](../../artifacts-and-templates/api-and-event-contract.md), sequence diagrams, RFC for broad review |
 | Data flow | Data-flow diagram, event schemas, C4 diagrams where they clarify boundaries |
 | High-level design | C4 context/container diagrams; ADRs for significant decisions |
-| Deep dives | Capacity estimate, threat model, reliability review, query-plan analysis with `EXPLAIN` |
+| Deep dives | [Capacity estimation checklist](../../artifacts-and-templates/capacity-estimate.md), threat model, reliability review, query-plan analysis with `EXPLAIN` |
 
 These artifacts are selected according to the system's risks and audience; they are not required deliverables for every change. See the [System Design Process](../system-design-process/README.md) for the end-to-end design workflow and stakeholder review.
 
