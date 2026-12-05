@@ -11,4 +11,3 @@ A hands-on TypeScript lab for learning event-driven architecture, distributed sy
 - [Event-driven data platform implementation scaffold](src/event_driven_data_platform/README.md)
 - [Changelog](CHANGELOG.md)
 - [AWS services learning catalog](docs/system-design/concepts/aws-services-catalog.md)
-- [AWS architecture agent](docs/system-design/concepts/aws-architecture-agent.md)

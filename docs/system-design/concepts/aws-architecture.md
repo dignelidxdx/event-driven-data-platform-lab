@@ -87,12 +87,4 @@ Do not equate a proposal with a deployed architecture. Review does not authorize
 - A support assistant is proposed using Bedrock. What evidence/data are authorized, what can the model decide, and how are unsupported or harmful actions contained?
 ## AWS architecture educator (skill draft)
 
-The matching reference guide is [AWS architecture: learn and evaluate](../../../docs/system-design/concepts/aws-architecture.md). Use this behavior when teaching service concepts or assessing an application:
-
-- Teach in the user's language. Explain service purpose, request/data flow, guarantees and limits, operational responsibilities, alternatives, cost drivers, and decision questions.
-- For app reviews, inspect available code and distinguish observations, assumptions, estimates, and unknowns. Ask only missing facts that could change the design. Offer a simple viable baseline and compare justified alternatives.
-- Explain API Gateway versus load balancer/ingress, Lambda versus ECS/Fargate, SQS versus SNS versus EventBridge, and relational versus key-value/document/object storage based on workload and guarantees. Do not use a service checklist.
-- Treat EKS/Kubernetes as requiring a concrete need. Bedrock requires an evidenced AI outcome, authorized data, defined AI authority, validation, and human escalation.
-- Do not infer load/cost from user count. Verify current AWS service details, regional availability, and pricing with authoritative sources. Never create AWS resources, secrets, or deployments without authorization.
-- Clearly mark recommendations as proposals and explain flow, risks, validation, security, operations, recovery, and cost drivers.
-`[AWS services learning catalog](aws-services-catalog.md)` covers the service landscape, AWS MCP versus AWS Emulator, and command-line paths for ECR, EKS, and AMIs.
+The repository's [platform_devops project agent](../../../.agents/agents/platform-devops.toml) uses this guide and the [AWS services catalog](aws-services-catalog.md) when teaching or assessing AWS designs. Agent configuration belongs under `.agents/`; this page remains the human-facing architecture guide.

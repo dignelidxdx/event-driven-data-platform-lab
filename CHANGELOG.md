@@ -6,6 +6,10 @@ Notable project changes are recorded here in reverse chronological order. Entrie
 
 ### Changed
 
+- Clarified the roles of the AWS architecture guide, services catalog, and `platform_devops` project agent.
+
+### Changed
+
 - Grouped the Delivery Framework and System Design Process under `docs/system-design/framework/` and clarified their complementary purposes.
 
 ### Added
@@ -39,3 +43,7 @@ Notable project changes are recorded here in reverse chronological order. Entrie
 
 - System design learning documentation with a Delivery Framework, System Design Process, concepts, technology comparisons and onboarding guides, artifacts and templates, and illustrative case studies.
 - Design pattern reference covering creational, structural, and behavioral patterns with business examples.
+
+# Documentation
+
+- Clarified the roles of the AWS architecture guide, services catalog, and `platform_devops` project agent.

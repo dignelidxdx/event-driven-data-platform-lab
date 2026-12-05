@@ -11,6 +11,6 @@ Reference notes for ideas used by the [Delivery Framework](../framework/delivery
 - [Data and storage](data-and-storage.md) — data workloads and trade-offs, transactions, migrations, and query plans.
 - [Reliability and metrics](reliability-and-metrics.md)
 - [Evolutionary architecture and engineering practices](evolutionary-architecture.md) — iterative change, process versus engineering practices, and architectural fitness functions.
-- [AWS architecture: learn and evaluate](aws-architecture.md) - service responsibilities, selection questions, application assessment, and trade-offs.
-- [AWS services learning catalog](aws-services-catalog.md) - core services by category, selection prompts, and deployment paths.
-- [AWS architecture agent](aws-architecture-agent.md) - role purpose, references, and separate MCP setup guidance.
+- [AWS architecture: learn and evaluate](aws-architecture.md) — human-facing method for assessing AWS designs and comparing service responsibilities and trade-offs.
+- [AWS services learning catalog](aws-services-catalog.md) — service landscape by category, with selection prompts.
+- [AWS architecture agent](aws-architecture-agent.md) — pointer to the `platform_devops` project agent definition under `.agents/`.

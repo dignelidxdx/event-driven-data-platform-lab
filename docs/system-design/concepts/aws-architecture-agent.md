@@ -1,6 +1,8 @@
 # AWS Architecture Agent: Role Reference
 
-The existing `platform_devops` project agent uses the AWS architecture instructions in `.agents/agents/platform-devops.toml`. The role is registered in `.codex/config.toml` and can be invoked as `platform_devops` when the repository is trusted and project agents are enabled.
+This page explains which repository agent supports AWS architecture work. It is not a second architecture guide or a separate agent definition; the executable role lives in [`.agents/agents/platform-devops.toml`](../../../.agents/agents/platform-devops.toml), and its registered alias is in [`.codex/config.toml`](../../../.codex/config.toml).
+
+The existing `platform_devops` project agent is the AWS architecture educator and platform/DevOps specialist. It can be invoked as `platform_devops` when the repository is trusted and project agents are enabled.
 
 ## Role
 

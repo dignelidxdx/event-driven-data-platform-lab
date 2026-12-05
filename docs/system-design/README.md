@@ -101,4 +101,4 @@ For a worked project journey from specification through implementation and an il
 - [Messaging platform](case-studies/messaging-platform.md)
 - [AWS architecture: learn and evaluate](concepts/aws-architecture.md)
 - [AWS services learning catalog](concepts/aws-services-catalog.md)
-- [AWS architecture agent](concepts/aws-architecture-agent.md)
+- [AWS architecture agent role reference](concepts/aws-architecture-agent.md)
