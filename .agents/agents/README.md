@@ -10,8 +10,10 @@ Role instructions are stored in this directory. The project-level `.codex/config
 
 | Role | Responsibility | Boundary |
 |---|---|---|
+| `business_analyst` | Discover business needs, stakeholders, goals, constraints, workflows, and testable acceptance criteria | Separates confirmed facts from assumptions; does not invent requirements or choose technical solutions |
 | `frontend` | Browser UI, React, JavaScript/TypeScript, CSS/SCSS, accessibility | Does not assume a backend or add dependencies without authorization |
 | `backend` | Backend/API design and implementation using the language selected by the relevant model | Follows specifications and ADRs; does not introduce infrastructure by default |
+| `qa_engineer` | Risk-based verification, including suitable automated checks and exploratory UI, mobile, and accessibility testing | Selects tools from the project stack; does not claim unrun checks or target shared/production environments without authorization |
 | `backend_expert` | Read-only backend review of design patterns, duplication, SOLID, and maintainability | Recommends changes only for concrete problems; does not modify code |
 | `code_quality_reviewer` | Read-only review of executable code for unused code, duplication, complexity, maintainability, and justified design improvements | Reports evidence and minimal proposals; does not modify code or request patterns without a concrete need |
 | `platform_devops` | Containers, delivery pipelines, cloud platform, AWS and managed-service trade-offs | Kubernetes, CI/CD, databases, cloud changes, and deployments remain subject to repository approval rules |

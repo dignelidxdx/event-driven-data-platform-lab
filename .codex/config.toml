@@ -6,9 +6,17 @@ max_concurrent_threads_per_session = 4
 description = "Build or review user-facing web interfaces using the repository's frontend conventions and justified React, JavaScript, TypeScript, CSS, or SCSS choices."
 config_file = "../.agents/agents/frontend.toml"
 
+[agents.business_analyst]
+description = "Discover business needs, stakeholders, goals, constraints, workflows, and acceptance criteria before solution design."
+config_file = "../.agents/agents/business-analyst.toml"
+
 [agents.backend]
 description = "Design and implement backend services and APIs using the language selected by the relevant model specification."
 config_file = "../.agents/agents/backend.toml"
+
+[agents.qa_engineer]
+description = "Plan and perform risk-based software verification, including automated checks and exploratory UI, mobile, and accessibility testing where applicable."
+config_file = "../.agents/agents/qa-engineer.toml"
 
 [agents.backend_expert]
 description = "Review backend code for justified design patterns, duplication, SOLID concerns, and maintainability risks."
