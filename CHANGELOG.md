@@ -10,6 +10,10 @@ Notable project changes are recorded here in reverse chronological order. Entrie
 
 ### Added
 
+- Expanded `platform_devops` to teach AWS architecture and assess application deployment options; expanded `architecture_sre` to assess software architecture before and after implementation.
+- AWS service learning catalog and CLI/MCP deployment pathways for containers, EKS, ECR, and EC2 images.
+- Deployment decision guide with evidence-based questions, low-cost and scalable paths, container/IaC/Kubernetes/secret-handling practices, and a Kubernetes Task API example.
+- Adaptable transversal inquiry guide for evidence-first, AI-aware system design, linked to the system design interviewer skill.
 - Expanded the data and storage concept reference with workloads, sources of truth, derived data, and architecture trade-offs.
 - Local `fde-kit` MVP with project scaffolding, declarative agent and hook contracts, deterministic validation and evaluations, and an executable inventory example.
 - Read-only code quality reviewer agent for evidence-backed findings on unused code, duplication, complexity, and maintainability.

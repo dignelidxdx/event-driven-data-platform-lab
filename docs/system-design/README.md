@@ -20,6 +20,7 @@ For a worked project journey from specification through implementation and an il
 
 - [Frameworks overview](framework/README.md)
 - [Forward Deployment Engineering Framework](framework/forward-deployment-engineering/README.md)
+- [Deployment decision guide](framework/forward-deployment-engineering/06-deploy.md#deployment-decision-guide) - practical questions and trade-offs for low-cost and scalable deployments.
 - [SRE System Assessment Framework](framework/sre/README.md)
 - [SRE assessment steps](framework/sre/README.md#assessment-steps)
 - [SRE assessment worksheet](framework/sre/assessment-worksheet.md)
@@ -98,3 +99,6 @@ For a worked project journey from specification through implementation and an il
 - [URL shortener](case-studies/url-shortener.md)
 - [Social feed](case-studies/social-feed.md)
 - [Messaging platform](case-studies/messaging-platform.md)
+- [AWS architecture: learn and evaluate](concepts/aws-architecture.md)
+- [AWS services learning catalog](concepts/aws-services-catalog.md)
+- [AWS architecture agent](concepts/aws-architecture-agent.md)

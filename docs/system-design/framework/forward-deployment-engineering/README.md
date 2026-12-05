@@ -21,7 +21,7 @@ FDE and Delivery overlap where a solution must be designed. Use the Delivery Fra
 3. [Design](03-design.md) — determine components, APIs, data flows, AI layers where relevant, integrations, security, and deployment approach.
 4. [Build](04-build.md) — create workflow solutions that deliver the defined capabilities.
 5. [Integrate](05-integrate.md) — connect the solution with customer systems, APIs, databases, authorizations, and workflows.
-6. [Deploy](06-deploy.md) — put the solution in an environment where users can use it.
+6. [Deploy](06-deploy.md) - put the solution in an environment where users can use it; includes deployment selection questions and low-cost versus scalable paths.
 7. [Observe](07-observe.md) — turn evidence about user behavior, errors, reliability, cost, and infrastructure into insights about outcomes.
 8. [Iterate](08-iterate.md) — use feedback and evidence to plan and deliver continuous improvements.
 
